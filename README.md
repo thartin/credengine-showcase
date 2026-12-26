@@ -26,7 +26,7 @@ CredEngine is a product of Owrang Solutions, the software division of Owrang Com
 | **Nonprofits, NGOs and associations** | Organizations use it to grow their reach and influence through campaigns, press and social media, and to have a voice in the public and policy decisions that affect the people they serve. |
 | **PR and public-affairs firms** | Each client, whether a business or an organization, has a workspace of its own, which keeps that client's brand, accounts, approvals and records apart from every other client's. The firm assigns its people to each client and can offer CredEngine to its clients under its own name and web address. |
 
-Each workspace has a *Business* side (B2B pitches and leads, product launches and announcements, business campaigns) and an *Advocacy* side (suggested actions, issues, legislators and positions, the 30-day briefing and rapid response, report releases, op-eds, letters and testimony), switched with a toggle in the header. Everything else is shared by both: posts and series, press pitches, events, results, contacts and journalists, the team and its approvals, connected accounts, the brand guide and the media library. Because every workspace has both sides, a business can weigh in on policy and a nonprofit can pitch companies.
+Each workspace has a *Business* side (suggested actions for the business, such as trade events and press chances, B2B pitches and leads, product launches and announcements, business campaigns) and an *Advocacy* side (issues and their suggested actions, legislators and positions, the 30-day briefing and rapid response, report releases, op-eds, letters and testimony), switched with a toggle in the header. Everything else is shared by both: posts and series, press pitches, events, results, contacts and journalists, the team and its approvals, connected accounts, the brand guide and the media library. Because every workspace has both sides, a business can weigh in on policy and a nonprofit can pitch companies.
 
 ## You choose how much runs on its own
 
@@ -67,7 +67,7 @@ Beyond that, CredEngine stays out of the way: one-to-one emails have a plain Sen
 | **B2B pitches** | Once the customer describes its offer and its ideal customer, a research assistant finds matching companies from their own websites, SEC filings and public registries, each with its reasons and sources. It then finds the right people to write to and drafts the emails, which go out from the member's own mailbox at a measured daily pace. Replies are sorted so that the real ones reach the person. |
 | **Lead finder** | On the Business side, CredEngine finds public posts by people saying they need what the business sells, through official APIs where they allow it, and drafts a public reply under each post. Replies to leads always wait for a person and are sent one at a time rather than in bulk. |
 | **Competitor tracking** | Once the customer names similar organizations, CredEngine follows their public posts and numbers through official APIs where each allows it, showing them in a weekly view beside the customer's own. |
-| **Engage** | Each day CredEngine surfaces the replies and conversations worth answering, with a one-line reason for each, drafts responses and keeps contacts, partners and reporters together. It also finds Reddit threads worth answering, within each community's own rules, and handles keyword-triggered private replies and saved replies. |
+| **Engage** | Each day CredEngine surfaces the replies and conversations worth answering, with a one-line reason for each, drafts responses and keeps contacts, partners and reporters together. It also finds Reddit threads worth answering, within each community's own rules, and handles keyword-triggered private replies and saved replies. It reads mentions, comments and direct messages on Facebook, Instagram and X, along with replies on LinkedIn, YouTube, TikTok and Mastodon where each platform allows, drafting replies to mentions and routing a tracked reporter's post or message to Press. Google Business Profile reviews become replies to do. |
 | **Outreach** | Members send one-to-one emails from their own connected mailboxes, either at once as written or at a chosen time, while CredEngine keeps a record of the people the customer works with. |
 
 ### Write in your own voice
@@ -96,9 +96,19 @@ Beyond that, CredEngine stays out of the way: one-to-one emails have a plain Sen
 
 | | |
 |---|---|
-| **Suggested actions** | On the Advocacy side, CredEngine watches for the moments to speak up on the customer's issues: comment periods, hearings and other government proceedings (read straight from Polletter's library of official documents), news, conferences and calls for speakers, events, grant programs, partners' campaigns and the customer's own inbox. Every morning it ranks the best openings, explains why each one fits, and routes each to the right team member. The dashboard and a Monday email show what matters this week. |
+| **Suggested actions** | On the Advocacy side, CredEngine watches for the moments to speak up on the customer's issues: comment periods, hearings and other government proceedings (read straight from Polletter's library of official documents), news, conferences and calls for speakers, events, grant programs, partners' campaigns and the customer's own inbox. Every morning it ranks the best openings, explains why each one fits, and routes each to the right team member. The dashboard and a Monday email show what matters this week. Businesses receive suggested actions of their own on the Business side, such as trade events and press chances found for them. |
 | **The 30-day briefing** | Each week, for each issue, the briefing gathers what people have been saying about it, ranked by engagement and in their own words, with the other side's arguments. Drawn only from sources read the way their owners allow, it feeds the drafts, the campaign playbooks and the suggestions. |
 | **Voice in policy** | The Advocacy side covers legislators and the customer's recorded positions, along with comment letters, testimony, op-eds and rapid response when news breaks on an issue. |
+
+### Everything connected
+
+| | |
+|---|---|
+| **The morning coordinator** | Once each morning, a coordinator reads each member's new items, all marked as outside content, and proposes actions of fixed kinds on the Today page, where the member can accept or dismiss each one. Code checks every proposal before it appears (any quoted date must appear in its quote and any named record must exist); the coordinator does not send, approve or create anything on its own. |
+| **Finds become work** | Any social post, feed item, forwarded email or note that announces an event is offered as an event, with its date, place and link quoted and a pitch-by date set ahead of it. Mail in the inbox reaches the right page: a partner's request becomes a partner ask, an outlet's call for quotes goes to Press, and mail from a known reporter raises a press opportunity. Hearings in Polletter's records become dated openings; when a date moves, CredEngine updates or closes the old action and tells the owner of any campaign it affects. |
+| **Relationships that build themselves** | Pitches and replies are recorded on each contact, while a journalist who has replied to the customer or covered them is offered as warm, which raises them in pitch ranking. CredEngine matches the same person across sources within the member's own records, links officials named in findings to the officials data, gives partners their own contacts and offers duplicate contacts for merging. Engaged B2B leads are offered for the member's contacts as well. People who comment on several posts are offered as supporters, volunteers or creators and are added to contacts only when the member accepts; adding them does not message, email or subscribe them. |
+| **Results that feed back** | Found coverage notifies the team, links to its pitch and journalist, and offers to share it, while placements recorded by hand count on Impact. Each post is linked to the opportunity it answered, so that the ranking learns issue by issue. Ad and campaign results appear inside the campaign itself, while event outcomes suggest the next venue and fill in the speaker kit. Results also show on Today and in the Monday report. |
+| **Campaigns that stay current** | Each new finding in a campaign's issue, place or bill is suggested to the campaign's owner, with campaign events placed on the events calendar. Hand-made to-dos carry forward from week to week with their deadline reminders, as do partner asks' deadlines, while saying yes to attend an event puts it on the calendar. When a client rejects a draft, its writer is notified. |
 
 ### Work your way
 
@@ -115,7 +125,7 @@ Beyond that, CredEngine stays out of the way: one-to-one emails have a plain Sen
 ```mermaid
 flowchart LR
   M["Your material and plans<br/>launches, campaigns, series"] --> W
-  F["Moments to speak up<br/>news, events, hearings,<br/>comment periods"] --> R["Suggested actions<br/>(Advocacy side)"]
+  F["Moments to show up<br/>news, events, hearings,<br/>inbox, social posts"] --> R["Suggested actions<br/>on both sides"]
   R --> W["Draft in your<br/>voice and brand"]
   W --> C["Automatic checks<br/>facts · consistency · risk"]
   C --> A{"Your level:<br/>review each piece,<br/>approve the plan,<br/>or fully automatic"}
@@ -134,6 +144,7 @@ flowchart LR
 
 - Every account starts with a person reviewing each piece, after which its owner decides how far to go, up to fully automatic behind a plain warning.
 - Some things always stay with a person: new ad spend beyond a budget that a person set, a firm's client's accounts beyond what the client agreed to, and whatever a platform's rules or the law require.
+- Connections that would add work, contacts or messages arrive as suggestions that the person accepts; the morning coordinator does not send, approve or create anything on its own.
 - Members' AI can do anything the dashboard does, while each approval made from a chat is given in the chat app's own confirmation box and recorded as the member's, or made by pressing Approve on CredEngine's page where an app has no box. API keys are approved once, when they are made, and do not approve anything themselves.
 - Any automatic reply or email that a person did not approve word for word states that it was sent via CredEngine.
 - CredEngine does not scrape any site: every platform is read and written through its documented interface, within each platform's limits. Websites are read politely, under an honest name and with respect for robots.txt and each site's pace; any site that refuses is skipped rather than worked around.
