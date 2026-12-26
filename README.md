@@ -104,7 +104,7 @@ Beyond that, CredEngine stays out of the way: one-to-one emails have a plain Sen
 
 | | |
 |---|---|
-| **Your own AI** | Teams that work in an AI chat app can connect it and do the day's writing, editing and planning there. Work drafted in a chat needs one approval on CredEngine's own page, then runs at the account's level. |
+| **Your own AI** | Teams that work in an AI chat app can connect it and do everything there that CredEngine's dashboard allows, from writing and editing to planning and approving. When a member approves from a chat, the chat app opens CredEngine's own page, out of sight of the chat and its model, where the member enters the current code from their authenticator app and presses Approve. Secrets such as an app password or a site's admin key are typed on a small CredEngine page rather than into the chat, while connecting a social account, paying and setting up an authenticator open that company's own page and then return to the chat. Once approved, work drafted in a chat runs at the account's level like any other work. |
 | **Open API** | CredEngine offers a REST API with its own published description and keys that an admin makes and revokes. Webhooks report events such as a post published, a reply received or a campaign finished, alongside connections to automation tools. |
 | **White label for firms** | Firms can put CredEngine at their own web address, with their own name, logo and brand on their clients' pages, sign-in and emails. |
 | **Thoughts and updates** | The dashboard has a box where a member writes or speaks a thought, a reaction to the news or a project update, or sends one from their own AI. Each note stays private to its writer unless shared and is routed to what fits it: a reaction post, a letter to the editor, pitches to the reporters covering a story, or a product update. |
@@ -134,7 +134,7 @@ flowchart LR
 
 - Every account starts with a person reviewing each piece, after which its owner decides how far to go, up to fully automatic behind a plain warning.
 - Some things always stay with a person: new ad spend beyond a budget that a person set, a firm's client's accounts beyond what the client agreed to, and whatever a platform's rules or the law require.
-- Members' AI can draft, edit and plan, but approval happens only on CredEngine's own page. API keys are approved once, when they are made, and do not approve anything themselves.
+- Members' AI can do anything the dashboard does, but every approval happens on CredEngine's own page with the member's current authenticator code, which an AI cannot produce. API keys are approved once, when they are made, and do not approve anything themselves.
 - Any automatic reply or email that a person did not approve word for word states that it was sent via CredEngine.
 - CredEngine does not scrape any site: every platform is read and written through its documented interface, within each platform's limits. Websites are read politely, under an honest name and with respect for robots.txt and each site's pace; any site that refuses is skipped rather than worked around.
 - Models that read outside content do not have any tools and return only structured answers. Although a model may propose an edit or where ad money goes, code checks the proposal and applies it within fixed rules and the approved budget. The results that CredEngine reports come from the platforms themselves rather than from a model.
